@@ -6,6 +6,14 @@ Ver no indicativo quem está ligado por CPDLC.
 
 ![CPDLC Labels](images/cpdlc-labels.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`CPDLC-Labels-Setup.exe`](download/CPDLC-Labels-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **CPDLC-Labels.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. Liga o plugin. As caixas aparecem sozinhas.
+
+## Introdução
+
 ### O que é
 
 O **CPDLC Labels** põe uma caixa à volta do indicativo dos aviões com ligação de dados.

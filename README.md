@@ -6,6 +6,14 @@ See on the callsign who is connected by CPDLC.
 
 ![CPDLC Labels](images/cpdlc-labels.png)
 
+## Install and use, in short
+
+1. Download [`CPDLC-Labels-Setup.exe`](download/CPDLC-Labels-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
+2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **CPDLC-Labels.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+3. Load the plug-in. The boxes appear by themselves.
+
+## Introduction
+
 ### What it is
 
 **CPDLC Labels** puts a box around the callsign of the aircraft with a data link.
